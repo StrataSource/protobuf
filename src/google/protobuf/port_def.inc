@@ -677,6 +677,8 @@
 // For non-trivial unions
 #pragma warning(disable : 4582)
 #pragma warning(disable : 4583)
+// For octal escape sequences
+#pragma warning(disable : 4125)
 // For init_seg(lib)
 #pragma warning(disable : 4073)
 // To silence the fact that we will pop this push from another file

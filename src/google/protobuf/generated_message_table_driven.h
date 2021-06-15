@@ -105,7 +105,7 @@ struct PROTOBUF_EXPORT FieldMetadata {
     kCordType = 19,
     kStringPieceType = 20,
     kNumTypes = 20,
-    kSpecial = kNumTypes * kNumTypeClasses,
+    kSpecial = static_cast<int>( kNumTypes ) * kNumTypeClasses,
   };
 
   static int CalculateType(int fundamental_type, FieldTypeClass type_class);
